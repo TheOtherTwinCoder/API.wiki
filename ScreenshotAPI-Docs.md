@@ -15,8 +15,7 @@ Try it out at (URL)!
 4. /APIKEY/(any website), fullpage <-- add ", fullpage" to the end of a website to screenshot the entire page!
 
 
-
-*** E
+> Hello
 
 
 
