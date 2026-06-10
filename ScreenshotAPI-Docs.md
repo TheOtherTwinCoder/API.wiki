@@ -6,7 +6,7 @@ I love creating apps, but I've always wanted an easier way to screenshot website
 
 That's why I created ScreenshotAPI - an easy way to create screenshots of the start of a webpage - but even the full webpage (top to bottom)!
 
-Try it out at [(URL)](https://api-1-1k93.onrender.com/)!
+Try it out at [this website!](https://api-1-1k93.onrender.com/)!
 
 ### GET Requests
 1. /about
