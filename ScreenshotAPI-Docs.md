@@ -18,7 +18,7 @@ Try it out at [this website!](https://api-1-1k93.onrender.com/)
 > API Keys: Include an API Key for the website to work! Demo key pasted below!
 
 > [!CAUTION]
-> Note: Do NOT add "https://" to the start of a website! This will cause your request to fail!
+> Do NOT add "https://" to the start of a website! This will cause your request to fail!
 
 
 
@@ -32,7 +32,7 @@ curl -X POST "https://api-1-1k93.onrender.com/feedback/" \
   "name": "Orpheus"
 }' 
 >[!NOTE]
-> Note: There's more ways to send a POST request, this is just one of them!
+> There's more ways to send a POST request, this is just one of them!
 
 
 ### DEMO KEY: SCAPICGLg66znNb6vzsuC
