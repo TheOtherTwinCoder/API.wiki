@@ -14,7 +14,7 @@ Try it out at [this website!](https://api-1-1k93.onrender.com/)
 3. /APIKEY/(any website)
 4. /APIKEY/(any website), fullpage <-- add ", fullpage" to the end of a website to screenshot the entire page!
 
-> [!NOTE]
+> [!WARNING]
 > API Keys: Include an API Key for the website to work! Demo key pasted below!
 
 > [!CAUTION]
