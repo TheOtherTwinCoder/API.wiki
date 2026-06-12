@@ -1,18 +1,20 @@
-# Welcome to the ScreenshotAPI docs!
+# Welcome to the UniAPI docs!
 
 Hey everyone!
 
-I love creating apps, but I've always wanted an easier way to screenshot websites by using a simple fetch :)
+I love creating apps, but I've always wanted an easier way to do many things by using a simple fetch :)
 
-That's why I created ScreenshotAPI - an easy way to create screenshots of the start of a webpage - but even the full webpage (top to bottom)!
+That's why I created UniAPI - an easy way to do many things a DEV might need to do!
 
 Try it out at [this website!](https://api-1-1k93.onrender.com/)
 
 ### GET Requests
 1. /about
-2. /howtouse
-3. /APIKEY/(any website)
-4. /APIKEY/(any website), fullpage <-- add ", fullpage" to the end of a website to screenshot the entire page!
+2. /APIKEY/(any website)
+3. /APIKEY/(any website), fullpage <-- add ", fullpage" to the end of a website to screenshot the entire page!
+4. /wordcount
+5. /title/{url}
+6. /ip-geo/{ip}
 
 > [!WARNING]
 > API Keys: Include an API Key for the website to work! Demo key pasted below!
